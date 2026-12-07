@@ -938,11 +938,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1794950393,
-        "narHash": "sha256-FhHQh+u+NlCGJnEyQC3Nf/XoMO3VMkwVZEcJUmLiil8=",
+        "lastModified": 1794950857,
+        "narHash": "sha256-w2wdjk0e2CBbYzsbKKKIq3+YB3OTehWMhLaSZRiWQRg=",
         "owner": "tragedy-mc",
         "repo": "misfortune-releases",
-        "rev": "2ca53bc05e01e09a624c6ad2040a2e7319a5ee47",
+        "rev": "d64728d8530b6c457560bff3dc6242000e6cc55b",
         "type": "github"
       },
       "original": {

@@ -2,3 +2,9 @@ onboarding = false
 
 [ui]
 agent_panel_sort = "spaces"
+
+[keys]
+resize_pane_left = "ctrl+shift+alt+left"
+resize_pane_down = "ctrl+shift+alt+down"
+resize_pane_up = "ctrl+shift+alt+up"
+resize_pane_right = "ctrl+shift+alt+right"
