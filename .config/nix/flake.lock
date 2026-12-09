@@ -205,21 +205,6 @@
         "type": "github"
       }
     },
-    "crane": {
-      "locked": {
-        "lastModified": 1793836618,
-        "narHash": "sha256-TREenflwEjxOSq292FYwbc3kEm7TDRtXCZRNWEdjBmg=",
-        "owner": "ipetkov",
-        "repo": "crane",
-        "rev": "79fd63528501446749c09f08cad486a58c7d173e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ipetkov",
-        "repo": "crane",
-        "type": "github"
-      }
-    },
     "crate2nix": {
       "flake": false,
       "locked": {
@@ -1790,21 +1775,21 @@
     },
     "sonara": {
       "inputs": {
-        "crane": "crane",
         "nixpkgs": "nixpkgs_11",
         "rust-overlay": "rust-overlay_5"
       },
       "locked": {
-        "lastModified": 1794947781,
-        "narHash": "sha256-Tx9j1y35QU42YTcRA65DNQcxNey1AB1oyamlUHJBHsk=",
+        "lastModified": 1793977291,
+        "narHash": "sha256-4+v8561m08p3k/QzAM+xogAWnvKObzOtMYzief+Ni9o=",
         "owner": "nolight132",
         "repo": "sonora",
-        "rev": "91d8055b2e36d0b221877d791ddfa7f4d840ad1a",
+        "rev": "25702feb4ace2675867fae6d46f9cc079e051642",
         "type": "github"
       },
       "original": {
         "owner": "nolight132",
         "repo": "sonora",
+        "rev": "25702feb4ace2675867fae6d46f9cc079e051642",
         "type": "github"
       }
     },

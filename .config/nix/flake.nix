@@ -16,7 +16,8 @@
     opal.url = "github:idle-river/opal";
     helium.url = "github:schembriaiden/helium-browser-nix-flake";
     tableplus.url = "github:anaclumos/tableplus.nix";
-    sonara.url = "github:nolight132/sonora";
+    # Pinned: newer revs build from source and need a manually-fetched Xcode.app
+    sonara.url = "github:nolight132/sonora/25702feb4ace2675867fae6d46f9cc079e051642";
     misfortune.url = "github:tragedy-mc/misfortune-releases";
   };
 

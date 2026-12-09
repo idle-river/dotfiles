@@ -1,0 +1,13 @@
+include = []
+
+[env]
+EDITOR = "nvim"
+
+[aliases]
+ll = "ls -la"
+
+[prompt]
+left = "{cwd:short} {git.branch} "
+right = "{exit_code:nonzero} {duration:>2s}"
+char = { ok = "❯", err = "✗" }
+

@@ -53,6 +53,9 @@ set -gx SSH_AUTH_SOCK "/Users/Maaz/.bitwarden-ssh-agent.sock"
 # GPG
 set -gx GPG_TTY (tty)
 
+# Hostname
+set -gx HOSTNAME Macbook-Pro
+
 # Rust
 fish_add_path (brew --prefix rustup)/bin
 fish_add_path "$HOME/.cargo/bin"

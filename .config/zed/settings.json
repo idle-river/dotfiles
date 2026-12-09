@@ -7,6 +7,12 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "proxy": "",
+  "completion_menu_item_kind": "symbol",
+  "terminal": {
+    "font_family": "JetBrainsMono Nerd Font"
+  },
   "ssh_connections": [
     {
       "host": "nixos",

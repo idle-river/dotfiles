@@ -7,10 +7,11 @@
     kubernetes-helm
     lima
     minikube
-    podman
-    podman-compose
-    podman-desktop
-    podman-tui
+    colima
+    docker
+    docker-buildx
+    docker-compose
+    lazydocker
     qemu
     utm
     container
