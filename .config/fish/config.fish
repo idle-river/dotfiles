@@ -21,7 +21,7 @@ if status is-interactive
 
     # Nix Darwin
     # alias nrs 'sudo darwin-rebuild switch --flake ~/Dotfiles/.config/nix#MacBook-Pro'
-    alias 'sudo darwin-rebuild switch --flake ~/Dotfiles/.config/nix#MacBook-Pro --log-format internal-json -v &| rom'
+    alias nrs 'sudo darwin-rebuild switch --flake ~/Dotfiles/.config/nix#MacBook-Pro --log-format internal-json -v &| rom'
     alias update 'nix flake update --flake ~/Dotfiles/.config/nix'
     alias upgrade 'update && nrs'
     alias clean 'sudo nix-collect-garbage -d'
