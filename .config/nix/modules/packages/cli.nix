@@ -24,5 +24,6 @@
     yt-dlp
     zoxide
     codecrafters-cli
+    rom # Makes nix look rlly cool
   ];
 }
