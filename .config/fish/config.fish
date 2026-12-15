@@ -76,3 +76,8 @@ eval (/opt/homebrew/bin/brew shellenv fish)
 
 # Debug Server Binary
 fish_add_path "/Applications/Xcode.app/Contents/SharedFrameworks/LLDB.framework/Versions/A/Resources"
+
+# Added by LM Studio CLI (lms)
+set -gx PATH $PATH /Users/Maaz/.lmstudio/bin
+# End of LM Studio CLI section
+
