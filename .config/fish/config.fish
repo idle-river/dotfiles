@@ -1,7 +1,4 @@
 if status is-interactive
-    # Activate Dotenv On CD
-    eval (devenv hook fish)
-
     # Aliases
     alias cat /run/current-system/sw/bin/bat
     alias ocat /bin/cat
@@ -27,7 +24,6 @@ if status is-interactive
     alias v nvim
     alias y yazi
     alias k kubectl
-    alias j jj
     alias aria aria2c
 end
 
