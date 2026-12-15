@@ -2,13 +2,6 @@ if status is-interactive
     # Activate Dotenv On CD
     eval (devenv hook fish)
 
-    # Shell Completions / Initializations
-    starship init fish | source
-    zoxide init fish | source
-    doppler completion | source
-    tailscale completion fish | source
-    herdr completion fish | source
-
     # Aliases
     alias cat /run/current-system/sw/bin/bat
     alias ocat /bin/cat
@@ -63,7 +56,6 @@ fish_add_path "$HOME/.cargo/bin"
 
 # Homebrew
 fish_add_path /opt/homebrew/bin
-set -gx HOMEBREW_NO_ENV_HINTS 1
 
 # Editor
 set -gx EDITOR nvim
@@ -74,10 +66,12 @@ set -gx TERM xterm-256color
 # Homebrew Environment
 eval (/opt/homebrew/bin/brew shellenv fish)
 
-# Debug Server Binary
-fish_add_path "/Applications/Xcode.app/Contents/SharedFrameworks/LLDB.framework/Versions/A/Resources"
-
-# Added by LM Studio CLI (lms)
+# LM Studio
 set -gx PATH $PATH /Users/Maaz/.lmstudio/bin
-# End of LM Studio CLI section
 
+# Initializations (prompt, zoxide, etc.) — each file in init/ is sourced
+if status is-interactive
+    for file in $__fish_config_dir/init/*.fish
+        source $file
+    end
+end
