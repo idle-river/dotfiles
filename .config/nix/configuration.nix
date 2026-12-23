@@ -3,7 +3,7 @@
     ./modules/packages
     ./brew.nix
     ./modules/core
-    ./modules/aerospace
+    ./modules/spaceman
     ./modules/development
   ];
 

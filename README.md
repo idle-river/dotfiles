@@ -16,7 +16,7 @@
 | Shell           | [fish](https://fishshell.com) + [starship](https://starship.rs) + [zoxide](https://github.com/ajeetdsouza/zoxide) | Aliases and functions live in `.config/fish`          |
 | Terminal        | [Ghostty](https://ghostty.org)                                                                                    | Catppuccin Mocha, JetBrains Mono, cursor-smear shader |
 | Editors         | [Neovim](https://neovim.io) ([LazyVim](https://www.lazyvim.org)) · [Zed](https://zed.dev)                         | Catppuccin / Tokyo Night themes                       |
-| Windows         | [AeroSpace](https://nikitabobko.github.io/AeroSpace/guide)                                                        | Tiling WM, `alt` + `hjkl`                             |
+| Windows         | [Spaceman](https://github.com/anomalyco/spaceman)                                                                 | Tiling WM, `alt` + `hjkl`                             |
 | Multiplexer     | [tmux](https://github.com/tmux-plugins/tpm)                                                                       | Catppuccin, mouse on, windows start at 1              |
 | Version control | [jj](https://docs.jj-vcs.dev) + git                                                                               | Commits signed with GPG                               |
 | Secrets         | Bitwarden SSH agent · GPG · secretspec · Doppler                                                                  | Nothing secret is stored in this repo                 |
@@ -28,7 +28,6 @@
 
 ```text
 Dotfiles/
-├── .aerospace.toml            # AeroSpace config   → ~/.aerospace.toml
 └── .config/                   # everything below   → ~/.config/
     ├── nix/                   # the system: flake + nix-darwin
     │   ├── flake.nix          #   inputs + the "MacBook-Pro" host
@@ -38,7 +37,7 @@ Dotfiles/
     │       ├── core/          #   nix settings, shell, fonts, macOS defaults
     │       ├── packages/      #   system packages, split by category
     │       ├── development/   #   per-language toggles (macbook.development.*)
-    │       ├── aerospace/     #   tiling WM settings
+    │       ├── spaceman/      #   tiling WM: cask, config, autostart
     │       └── tailscale/     #   tailscaled service (currently not imported)
     ├── fish/                  # config.fish, functions/, conf.d/
     ├── ghostty/  nvim/  tmux/  zed/  jj/  git/  herdr/  secretspec/  ...
