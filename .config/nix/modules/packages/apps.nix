@@ -35,5 +35,6 @@ in
     whatcable
     zed-editor
     zedCompat
+    lmstudio
   ];
 }
