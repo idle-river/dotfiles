@@ -6,12 +6,8 @@ let
 in
 {
   environment.systemPackages = fromInputs [
-    "aegis"
     "clonee"
     "helium"
-    "opal"
-    "silicate"
     "sonara"
-    "misfortune"
   ];
 }

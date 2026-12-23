@@ -23,13 +23,10 @@ in
     appcleaner
     bitwarden-desktop
     bruno
-    element-desktop
-    herdr
     iina
     localsend
     moonlight
-    raycast
-    slack
+    lookapp
     tableplus
     vesktop
     whatcable
